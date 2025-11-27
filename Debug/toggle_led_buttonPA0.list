@@ -420,7 +420,7 @@ int main(void)
  8000536:	4603      	mov	r3, r0
  8000538:	71bb      	strb	r3, [r7, #6]
 
-	      if (currentState == 1 && lastState == 0)
+	  if (currentState == 1 && lastState == 0)
  800053a:	79bb      	ldrb	r3, [r7, #6]
  800053c:	2b01      	cmp	r3, #1
  800053e:	d10a      	bne.n	8000556 <main+0x3e>
@@ -437,7 +437,7 @@ int main(void)
  8000552:	f000 f9c5 	bl	80008e0 <HAL_Delay>
 	      }
 
-	      lastState = currentState;
+	  lastState = currentState;
  8000556:	79bb      	ldrb	r3, [r7, #6]
  8000558:	71fb      	strb	r3, [r7, #7]
   {

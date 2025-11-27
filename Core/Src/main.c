@@ -98,13 +98,14 @@ int main(void)
   {
 	  uint8_t currentState = HAL_GPIO_ReadPin(Button_GPIO_Port, Button_Pin);
 
-	      if (currentState == 1 && lastState == 0)
+	  if (currentState == 1 && lastState == 0)
 	      {
 	          HAL_GPIO_TogglePin(Led_GPIO_Port, Led_Pin);
 	          HAL_Delay(200); // chống dội phím (debounce)
 	      }
 
-	      lastState = currentState;
+	  lastState = currentState;
+
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
